@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T09:39:00Z",
+  "generated_at": "2026-12-07T05:19:07Z",
   "source": "column",
   "latest": "2026-12",
   "months": [
@@ -7,43 +7,43 @@
       "month": "2026-06",
       "label": "Jun 2026",
       "sku_count": 3154,
-      "generated_at": "2026-12-06T09:38:43Z"
+      "generated_at": "2026-12-07T05:18:54Z"
     },
     {
       "month": "2026-07",
       "label": "Jul 2026",
       "sku_count": 2987,
-      "generated_at": "2026-12-06T09:38:45Z"
+      "generated_at": "2026-12-07T05:18:56Z"
     },
     {
       "month": "2026-08",
       "label": "Aug 2026",
       "sku_count": 3614,
-      "generated_at": "2026-12-06T09:38:48Z"
+      "generated_at": "2026-12-07T05:18:58Z"
     },
     {
       "month": "2026-09",
       "label": "Sep 2026",
       "sku_count": 3722,
-      "generated_at": "2026-12-06T09:38:51Z"
+      "generated_at": "2026-12-07T05:19:00Z"
     },
     {
       "month": "2026-10",
       "label": "Oct 2026",
       "sku_count": 4038,
-      "generated_at": "2026-12-06T09:38:54Z"
+      "generated_at": "2026-12-07T05:19:02Z"
     },
     {
       "month": "2026-11",
       "label": "Nov 2026",
       "sku_count": 4020,
-      "generated_at": "2026-12-06T09:38:57Z"
+      "generated_at": "2026-12-07T05:19:04Z"
     },
     {
       "month": "2026-12",
       "label": "Dec 2026",
-      "sku_count": 3859,
-      "generated_at": "2026-12-06T09:39:00Z"
+      "sku_count": 3865,
+      "generated_at": "2026-12-07T05:19:07Z"
     }
   ]
 }
